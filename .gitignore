@@ -1,0 +1,7 @@
+WavCaps/pretrained_models/*
+**/*.ckpt
+__pycache__/
+*.pyc
+**/*.pkl
+**/*.pth
+**/*.pt

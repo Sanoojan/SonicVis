@@ -1,0 +1,267 @@
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: Audio_descriptions/Gemini_capt1_audio_prompts_VGG.csv with MODEL_TYPE: clip ====
+Matched 866 files.
+Extracting text features...
+Mean similarity: 0.48435262
+Std: 0.112800114
+Min: 0.13706356
+Max: 0.8004647
+Matching Accuracy: 0.03810623556581986
+Recall@1: 0.0381
+Recall@5: 0.1363
+Recall@10: 0.1894
+Recall@20: 0.2494
+Recall@50: 0.3580
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: Audio_descriptions/Gemini_capt2_audio_prompts_VGG.csv with MODEL_TYPE: clip ====
+Matched 866 files.
+Extracting text features...
+Mean similarity: 0.4244825
+Std: 0.10382839
+Min: 0.13746022
+Max: 0.7460073
+Matching Accuracy: 0.050808314087759814
+Recall@1: 0.0508
+Recall@5: 0.1386
+Recall@10: 0.1905
+Recall@20: 0.2714
+Recall@50: 0.4238
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: Audio_descriptions/vgg_captions_Wavcaps.csv with MODEL_TYPE: clip ====
+Matched 1000 files.
+Extracting text features...
+Mean similarity: 0.64546746
+Std: 0.14163503
+Min: 0.24702084
+Max: 0.98490745
+Matching Accuracy: 0.068
+Recall@1: 0.0720
+Recall@5: 0.2340
+Recall@10: 0.3290
+Recall@20: 0.4190
+Recall@50: 0.5430
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: Audio_descriptions/VGG_CLAP.txt with MODEL_TYPE: clip ====
+Matched 1000 files.
+Extracting text features...
+Mean similarity: 0.6086424
+Std: 0.13912742
+Min: 0.17112918
+Max: 0.982271
+Matching Accuracy: 0.064
+Recall@1: 0.0640
+Recall@5: 0.1970
+Recall@10: 0.2870
+Recall@20: 0.3820
+Recall@50: 0.5310
+==== Comparing GT: Audio_descriptions/Gemini_capt1_audio_prompts_VGG.csv with CAP: Audio_descriptions/Gemini_capt2_audio_prompts_VGG.csv with MODEL_TYPE: clip ====
+Matched 866 files.
+Extracting text features...
+Mean similarity: 0.5289764
+Std: 0.11627443
+Min: 0.13544801
+Max: 0.89084774
+Matching Accuracy: 0.03233256351039261
+Recall@1: 0.0323
+Recall@5: 0.0947
+Recall@10: 0.1455
+Recall@20: 0.2125
+Recall@50: 0.3453
+==== Comparing GT: Audio_descriptions/Gemini_capt1_audio_prompts_VGG.csv with CAP: Audio_descriptions/vgg_captions_Wavcaps.csv with MODEL_TYPE: clip ====
+Matched 866 files.
+Extracting text features...
+Mean similarity: 0.5492542
+Std: 0.11784744
+Min: 0.10115717
+Max: 0.85156465
+Matching Accuracy: 0.03002309468822171
+Recall@1: 0.0277
+Recall@5: 0.1039
+Recall@10: 0.1640
+Recall@20: 0.2298
+Recall@50: 0.3025
+==== Comparing GT: Audio_descriptions/Gemini_capt1_audio_prompts_VGG.csv with CAP: Audio_descriptions/VGG_CLAP.txt with MODEL_TYPE: clip ====
+Matched 866 files.
+Extracting text features...
+Mean similarity: 0.5481205
+Std: 0.11705305
+Min: 0.13158303
+Max: 0.84132934
+Matching Accuracy: 0.018475750577367205
+Recall@1: 0.0162
+Recall@5: 0.0762
+Recall@10: 0.1339
+Recall@20: 0.2067
+Recall@50: 0.3164
+==== Comparing GT: Audio_descriptions/Gemini_capt2_audio_prompts_VGG.csv with CAP: Audio_descriptions/vgg_captions_Wavcaps.csv with MODEL_TYPE: clip ====
+Matched 866 files.
+Extracting text features...
+Mean similarity: 0.4868045
+Std: 0.1004976
+Min: 0.16885911
+Max: 0.7358669
+Matching Accuracy: 0.04734411085450346
+Recall@1: 0.0450
+Recall@5: 0.1293
+Recall@10: 0.1940
+Recall@20: 0.2806
+Recall@50: 0.4261
+==== Comparing GT: Audio_descriptions/Gemini_capt2_audio_prompts_VGG.csv with CAP: Audio_descriptions/VGG_CLAP.txt with MODEL_TYPE: clip ====
+Matched 866 files.
+Extracting text features...
+Mean similarity: 0.48194402
+Std: 0.104134135
+Min: 0.1562542
+Max: 0.76759166
+Matching Accuracy: 0.03233256351039261
+Recall@1: 0.0323
+Recall@5: 0.1143
+Recall@10: 0.1755
+Recall@20: 0.2771
+Recall@50: 0.4296
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: Audio_descriptions/Gemini_capt1_audio_prompts_VGG.csv with MODEL_TYPE: imagebind ====
+Matched 866 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.12603672
+Mean similarity: 0.3979867
+Std: 0.11980971
+Min: 0.084826864
+Max: 0.7743224
+Matching Accuracy: 0.04503464203233257
+Recall@1: 0.0450
+Recall@5: 0.1559
+Recall@10: 0.2229
+Recall@20: 0.2945
+Recall@50: 0.3891
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: Audio_descriptions/Gemini_capt2_audio_prompts_VGG.csv with MODEL_TYPE: imagebind ====
+Matched 866 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.16001268
+Mean similarity: 0.33503148
+Std: 0.11714243
+Min: 0.059424877
+Max: 0.7635933
+Matching Accuracy: 0.03464203233256351
+Recall@1: 0.0346
+Recall@5: 0.1109
+Recall@10: 0.1801
+Recall@20: 0.2621
+Recall@50: 0.3938
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: Audio_descriptions/vgg_captions_Wavcaps.csv with MODEL_TYPE: imagebind ====
+Matched 1000 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.18337457
+Mean similarity: 0.5422433
+Std: 0.17967263
+Min: 0.07631219
+Max: 0.99207234
+Matching Accuracy: 0.069
+Recall@1: 0.0700
+Recall@5: 0.2340
+Recall@10: 0.3230
+Recall@20: 0.4260
+Recall@50: 0.5370
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: Audio_descriptions/VGG_CLAP.txt with MODEL_TYPE: imagebind ====
+Matched 1000 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.1908129
+Mean similarity: 0.47623917
+Std: 0.17879309
+Min: 0.08012618
+Max: 0.9883624
+Matching Accuracy: 0.058
+Recall@1: 0.0580
+Recall@5: 0.1890
+Recall@10: 0.2680
+Recall@20: 0.3700
+Recall@50: 0.4950
+==== Comparing GT: Audio_descriptions/Gemini_capt1_audio_prompts_VGG.csv with CAP: Audio_descriptions/Gemini_capt2_audio_prompts_VGG.csv with MODEL_TYPE: imagebind ====
+Matched 866 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.16001268
+Mean similarity: 0.43380633
+Std: 0.1399068
+Min: 0.020257324
+Max: 0.7811406
+Matching Accuracy: 0.03810623556581986
+Recall@1: 0.0381
+Recall@5: 0.1028
+Recall@10: 0.1478
+Recall@20: 0.2090
+Recall@50: 0.3499
+==== Comparing GT: Audio_descriptions/Gemini_capt1_audio_prompts_VGG.csv with CAP: Audio_descriptions/vgg_captions_Wavcaps.csv with MODEL_TYPE: imagebind ====
+Matched 866 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.1836712
+Mean similarity: 0.40615982
+Std: 0.12821652
+Min: 0.06846246
+Max: 0.74255
+Matching Accuracy: 0.03926096997690531
+Recall@1: 0.0370
+Recall@5: 0.1270
+Recall@10: 0.1790
+Recall@20: 0.2552
+Recall@50: 0.3557
+==== Comparing GT: Audio_descriptions/Gemini_capt1_audio_prompts_VGG.csv with CAP: Audio_descriptions/VGG_CLAP.txt with MODEL_TYPE: imagebind ====
+Matched 866 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.19144006
+Mean similarity: 0.40030584
+Std: 0.14812511
+Min: 0.002034091
+Max: 0.81225216
+Matching Accuracy: 0.03117782909930716
+Recall@1: 0.0300
+Recall@5: 0.0866
+Recall@10: 0.1363
+Recall@20: 0.1952
+Recall@50: 0.3095
+==== Comparing GT: Audio_descriptions/Gemini_capt2_audio_prompts_VGG.csv with CAP: Audio_descriptions/vgg_captions_Wavcaps.csv with MODEL_TYPE: imagebind ====
+Matched 866 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.1836712
+Mean similarity: 0.36506182
+Std: 0.11897014
+Min: 0.0811229
+Max: 0.7232187
+Matching Accuracy: 0.046189376443418015
+Recall@1: 0.0450
+Recall@5: 0.1305
+Recall@10: 0.2079
+Recall@20: 0.3014
+Recall@50: 0.4515
+==== Comparing GT: Audio_descriptions/Gemini_capt2_audio_prompts_VGG.csv with CAP: Audio_descriptions/VGG_CLAP.txt with MODEL_TYPE: imagebind ====
+Matched 866 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.19144006
+Mean similarity: 0.37451136
+Std: 0.12733178
+Min: 0.08216809
+Max: 0.74658
+Matching Accuracy: 0.042725173210161664
+Recall@1: 0.0439
+Recall@5: 0.1224
+Recall@10: 0.2113
+Recall@20: 0.2979
+Recall@50: 0.4376
+==== Comparing GT: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with CAP: dataset/Datasets-Audio/VGG/vggsound_processed/meta_data.csv with MODEL_TYPE: imagebind ====
+Matched 1000 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.22023095
+Mean similarity: 1.0
+Std: 1.4279014e-07
+Min: 0.9999996
+Max: 1.0000005
+Matching Accuracy: 0.254
+Recall@1: 0.2540
+Recall@5: 0.8010
+Recall@10: 0.9360
+Recall@20: 0.9850
+Recall@50: 1.0000

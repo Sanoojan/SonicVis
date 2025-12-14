@@ -1,0 +1,11 @@
+==== BASIC STATISTICS ====
+Mean similarity: 0.46245164
+Std: 0.08295682
+Min: 0.14508122
+Max: 0.88024735
+Matching Accuracy: 0.021
+Recall@1: 0.0210
+Recall@5: 0.1070
+Recall@10: 0.2150
+Recall@20: 0.4185
+Recall@50: 0.7860

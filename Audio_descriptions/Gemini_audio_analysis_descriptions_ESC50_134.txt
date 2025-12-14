@@ -1,0 +1,832 @@
+FILE: 2-79769-A-26.wav
+PROMPT: The audio contains a **forced, strained, and somewhat theatrical or nervous laugh**. It sounds like someone deliberately producing a "ha-ha-ha" sound, rather than a genuine, spontaneous laugh.
+---
+FILE: 2-104877-A-3.wav
+PROMPT: The audio features a clear and prominent **rooster crow** ("cock-a-doodle-doo").
+---
+FILE: 1-36164-B-26.wav
+PROMPT: The audio appears to contain **lighthearted, almost giggling laughter** throughout the clip. It sounds like a single person laughing.
+---
+FILE: 4-172180-A-32.wav
+PROMPT: The audio features a sequence of distinct sounds, primarily related to typing and a notification:
+
+- **0:00 - 0:00.2:** A sharp, individual "click" sound, like a mouse click or a single key press.
+- **0:00.2 - 0:00.4:** A softer, duller "clack" sound, possibly another key press or a mouse release.
+- **0:00.6 - 0:01.0:** A clear, high-pitched "ding" or chime sound, typical of a system notification.
+- **0:01.0 - 0:01.9:** Silence.
+- **0:01.9 - 0:04.3:** A rapid succession of light "tap" sounds, indicating fast typing on a keyboard. These taps are softer and quicker than the initial click.
+---
+FILE: 4-181707-A-32.wav
+PROMPT: The audio primarily consists of **keyboard typing sounds**. It sounds like a mechanical keyboard, with distinct, clear, and somewhat clacky keypresses occurring in a short burst.
+---
+FILE: 4-99644-D-4.wav
+PROMPT: The audio begins with a very rapid, high-pitched, and almost continuous series of sharp, pulsing chirps or clicks, resembling a very fast insect stridulation or a rapid electronic beep. This rapidly transitions into a sustained, high-frequency buzzing or whirring sound, still with an underlying pulse, characteristic of an insect like a cricket or cicada rubbing its legs together (stridulation).
+
+From approximately 0:02.5, the sound evolves into distinct, rhythmic cricket chirps. There's a brief pause, followed by a clear, sustained "chirp" sound, and then another, slightly shorter "chirp" that fades out at the end of the recording.
+---
+FILE: 4-172143-A-13.wav
+PROMPT: The audio features the continuous, rhythmic chirping or stridulation of an insect, most likely a cricket. The sound is consistent throughout the short segment.
+---
+FILE: 1-75189-A-7.wav
+PROMPT: The audio features a continuous and prominent **buzzing sound**, highly characteristic of a large insect such as a bee or a wasp in flight. The buzzing maintains a consistent pitch and intensity throughout the clip, suggesting the insect is continuously active and likely close to the recording device.
+---
+FILE: 2-109231-B-9.wav
+PROMPT: The audio begins with a series of distinct, rhythmic beeps, reminiscent of a medical heart rate monitor. The beeps then rapidly accelerate, becoming faster and closer together, transitioning into a continuous, high-pitched, sustained tone, indicative of a "flatline" sound. This continuous tone then abruptly cuts off.
+---
+FILE: 5-188945-A-45.wav
+PROMPT: The audio features a consistent, loud, rhythmic sound of heavy machinery. It sounds like a combination of metallic grinding and clanking, possibly from a large engine or industrial equipment in motion, or a train. There's a persistent, powerful rumble underlying the more distinct mechanical sounds.
+---
+FILE: 3-151089-A-30.wav
+PROMPT: The audio features a sequence of percussive sounds:
+
+*   **0:00.000 - 0:00.150**: A single, distinct, moderate-impact tap or knock, with a slightly muffled or 'thump' quality, possibly on a resonant surface like wood.
+*   **0:00.150 - 0:00.400**: This is immediately followed by a rapid succession of 3-4 lighter, quicker tapping sounds, almost like quick finger taps or light, rapid scratching.
+*   **0:00.400 - End**: Silence.
+---
+FILE: 2-62226-A-26.wav
+PROMPT: The audio features **group laughter**.
+
+Specifically:
+The clip begins abruptly with **loud, boisterous, and hearty group laughter**, resembling guffaws and chortles from multiple individuals. The laughter is sustained and quite pronounced through the first second. It then gradually starts to subside, becoming less intense but still audible with distinct "ha-ha-ha" sounds and chuckles. The laughter fades out towards the end of the clip, concluding with a few final, softer chuckles.
+---
+FILE: 1-48413-A-38.wav
+PROMPT: The audio features a series of **nine distinct, clear, and resonant percussive taps**, strongly resembling the sound of a woodblock or a similar wooden striking instrument. The taps occur at a relatively slow and steady tempo.
+
+Here's a breakdown of the taps with approximate timings:
+
+*   **0:00:** Tap 1
+*   **0:00:** Tap 2 (a very brief pause after the first)
+*   **0:01:** Tap 3
+*   **0:01:** Tap 4 (a very brief pause after the third)
+*   **0:02:** Tap 5
+*   **0:02:** Tap 6 (a very brief pause after the fifth)
+*   **0:03:** Tap 7
+*   **0:03:** Tap 8 (a very brief pause after the seventh)
+*   **0:04:** Tap 9
+
+Each tap has a sharp attack and a short, clean decay, indicating a dry, percussive sound without significant resonance or reverberation. There are no other discernible sounds or background noises present in the recording.
+---
+FILE: 1-18757-A-4.wav
+PROMPT: The audio features distinct poultry vocalizations.
+
+- **0:00 - 0:01:** Soft, rhythmic **chicken clucking** is heard.
+- **0:01 - 0:04:** This transitions abruptly into a series of loud, rapid, and somewhat harsh **bird squawks or honks**. These vocalizations have a guttural quality, resembling an agitated goose or a very vocal chicken/rooster. The sound continues in bursts, fading out towards the end.
+---
+FILE: 3-96606-B-49.wav
+PROMPT: The audio features a continuous **sanding** sound, characterized by a persistent, abrasive friction throughout the clip.
+---
+FILE: 4-165933-A-45.wav
+PROMPT: The audio features a sequence of heavy mechanical sounds:
+
+*   **0:00 - 0:00.5:** A deep, continuous **rumbling** sound begins, suggesting a large machine or vehicle.
+*   **0:00.5 - 0:01.0:** A distinct, heavy **thud** or **clunk** occurs, possibly an impact or a large component shifting, overlaid on the ongoing rumble.
+*   **0:01.0 - 0:04.2:** Following the thud, a rhythmic **metallic clattering** or **rattling** sound emerges, consistent with something large and mechanical (e.g., train wheels, industrial conveyor) moving. This clattering continues until the end of the clip, accompanied by the underlying rumble.
+*   **0:04.2:** The sounds fade out.
+---
+FILE: 4-181708-A-32.wav
+PROMPT: The audio features the distinct sound of **mechanical keyboard typing**. There is a continuous series of individual key presses, suggesting someone is actively typing text at a moderate to fast pace. The sound has a sharp, clicky quality characteristic of mechanical switches.
+---
+FILE: 5-178997-A-24.wav
+PROMPT: The audio contains a series of distinct coughing sounds.
+
+- **0:00 - 0:01**: A deep, somewhat hoarse cough.
+- **0:01 - 0:02**: A second similar cough.
+- **0:02 - 0:03**: A slight pause.
+- **0:03 - 0:04**: A final, slightly shorter cough.
+---
+FILE: 4-188595-A-29.wav
+PROMPT: The audio contains the following sounds:
+
+*   **00:00 - 00:01:** A distinct gurgling sound, reminiscent of liquid being consumed or poured.
+*   **00:01 - 00:02:** A deep, audible sigh.
+*   **00:02 - 00:04:** Silence.
+---
+FILE: 4-175856-A-43.wav
+PROMPT: The audio begins with a low, rumbling ambient sound, suggestive of distant traffic or a vehicle idling. At approximately 0:01, a distinct vehicle horn sounds. It's a clear, moderately pitched 'honk' that is held for about half a second. Immediately following at 0:02, a second, slightly deeper-pitched horn sounds. This one is also a 'honk' but appears to be from a different vehicle, possibly larger, given its lower frequency. Both horn sounds then quickly fade out, with the ambient rumble also diminishing towards the end of the clip. The overall impression is that of a street or urban environment with passing vehicles.
+---
+FILE: 2-37870-A-2.wav
+PROMPT: The audio features the distinct sounds of a large animal, consistent with a pig or a wild boar.
+
+Here's a detailed transcription:
+
+*   **0:00 - 0:01.5:** A deep, sustained, guttural grunt or groan, with a slightly nasal quality, almost like a drawn-out "rrrrrgh."
+*   **0:01.5 - 0:02.5:** A brief pause, followed by a heavy intake of breath.
+*   **0:02.5 - 0:03.5:** A series of shorter, more forceful snorts and grunts, sounding like "hoo-unh, unh, unh."
+*   **0:03.5 - 0:04.0:** The sounds fade out with a final, softer snort.
+---
+FILE: 3-152912-A-26.wav
+PROMPT: [A high-pitched, breathy chuckle, sounding like "Heh heh... ah... heh heh-ah"]
+---
+FILE: 3-141240-A-44.wav
+PROMPT: The audio features the distinct sounds of a vehicle engine.
+
+Here's a detailed breakdown:
+
+*   **0:00 - 0:02:** The audio begins with the sound of an engine idling or running at a consistent, low to medium RPM. There's a slight hum and a steady mechanical thrumming.
+*   **0:02 - 0:03:** The engine sound continues, maintaining its steady pace.
+*   **0:03 - 0:04:** Abruptly, the engine **revs rapidly and loudly**, with a powerful acceleration sound, ending with a quick "whoosh" as if quickly throttling up.
+---
+FILE: 1-160563-B-48.wav
+PROMPT: The audio features a series of distinct **firecracker** sounds.
+
+Here's a breakdown:
+
+*   **0:00 - 0:01**: A clear, sharp "pop" or "crack" of a single firecracker.
+*   **0:01 - 0:02**: Another individual "pop" or "crack."
+*   **0:02 - 0:04**: A rapid succession of multiple, smaller "crackle" and "pop" sounds, characteristic of a string of firecrackers or a firecracker that produces a sustained crackling effect. These occur very quickly one after another, creating a dense, percussive burst that then trails off.
+---
+FILE: 2-39443-B-19.wav
+PROMPT: The audio features a sudden, very loud, and powerful explosion.
+
+Here's a breakdown:
+*   **0:00 - 0:01.3:** Silence.
+*   **0:01.3 - 0:02.5:** A very sharp, percussive **CRACK** immediately followed by a deep, resonant **BOOM** that strongly reverberates. The sound is extremely loud and impactful.
+*   **0:02.5 - 0:04.0:** The booming sound rapidly decays, leaving a fading echo or rumble that quickly diminishes in volume until the audio track ends.
+---
+FILE: 5-235644-A-30.wav
+PROMPT: The audio features the distinct sound of **knocking**.
+
+Specifically, there is a clear pattern of:
+*   **One initial knock**
+*   Followed by **two quick, successive knocks**
+
+The sound quality suggests knocking on a solid surface, likely wood, such as a door. There is a slight resonance after the knocks before the audio fades out. The environment appears quiet, allowing the knocking sound to be prominent.
+
+**Transcription:**
+
+**00:00 - 00:01**: [Sound of knocking - one distinct knock followed by two rapid, successive knocks, likely on a wooden door or surface]
+---
+FILE: 3-246513-A-16.wav
+PROMPT: The audio primarily consists of **strong, gusting wind sounds**. There are noticeable fluctuations in the intensity of the wind, indicating changes in its force or turbulence. No speech or other distinct sounds are present.
+---
+FILE: 4-187284-A-30.wav
+PROMPT: The audio features the sound of someone knocking on a hard surface, likely a door.
+
+*   **0:00 - 0:01:** A single, clear *thump* or *knock*.
+*   **0:01 - 0:02:** A rapid succession of five distinct *knocks*, with the final one being slightly softer.
+*   **0:02 - 0:04:** Silence.
+---
+FILE: 1-61252-A-11.wav
+PROMPT: The audio features a combination of natural and mechanical sounds, suggesting an environment near water with some human activity.
+
+Here's a detailed transcription:
+
+*   **[0:00 - 0:04] Constant deep hum/rumble:** A continuous, low-frequency motor or engine sound is present throughout the entire clip, suggesting a boat or machinery running in the background.
+*   **[0:00 - 0:04] Strong ocean waves:** Prominent and consistent sounds of large ocean waves crashing and breaking are audible. There's a distinct whooshing and surging of water, indicating a dynamic coastal or open water environment.
+*   **[0:00 - 0:04] Wind noise:** A subtle but perceptible wind sound is mixed with the waves, adding to the outdoor atmosphere.
+---
+FILE: 3-151213-A-24.wav
+PROMPT: [Cough]
+---
+FILE: 3-164216-B-6.wav
+PROMPT: The audio contains a series of **four distinct duck quacks**.
+---
+FILE: 1-61212-A-32.wav
+PROMPT: The audio appears to contain distinct, sharp clicking sounds, likely from individual keystrokes on a keyboard.
+
+Here's a detailed transcription:
+
+*   **00:00 - 00:01**: A sharp, distinct click.
+*   **00:01 - 00:02**: Another sharp, distinct click.
+*   **00:02 - 00:03**: A third sharp, distinct click.
+*   **00:03 - 00:04**: A final sharp, distinct click.
+---
+FILE: 5-242491-A-14.wav
+PROMPT: The audio features a natural outdoor soundscape. There is a continuous, gentle **wind** blowing softly throughout the entire clip. Overlaid on this background, distinct **bird calls** or **chirps** are audible from the beginning of the audio until the end.
+---
+FILE: 3-129338-A-13.wav
+PROMPT: The audio features a prominent and consistent sound of crickets. They produce a high-pitched, continuous chirping that suggests a natural, outdoor, likely nighttime environment. There are no other distinct sounds of speech, music, or complex sound events, indicating a focus on this singular insect sound.
+---
+FILE: 3-197408-B-8.wav
+PROMPT: The audio features a continuous and overlapping series of **bleating sounds**, characteristic of a **flock of sheep or goats**. Multiple animals appear to be vocalizing simultaneously, creating a bustling farmyard atmosphere. The bleats vary slightly in pitch and intensity throughout the clip.
+---
+FILE: 1-208757-A-2.wav
+PROMPT: The audio primarily features loud, distressed **pig squeals and grunts**.
+
+Here's a breakdown:
+*   **0:00 - 0:01:** A loud, sharp **pig squeal** begins, immediately followed by several quick, guttural **grunts and oinks**.
+*   **0:01 - 0:02:** The sounds continue with a mix of short, powerful **oinks** and deeper **grunts**, suggesting significant activity or distress.
+*   **0:02 - 0:03:** The sound shifts into a prolonged, high-pitched, and very distressed **pig squeal**, which sounds like a sustained cry.
+*   **0:03 - 0:04:** The high-pitched, distressed **squeal** continues, maintaining its intensity.
+*   **0:04 - 0:05:** The **squeal** abruptly cuts off or fades out quickly.
+---
+FILE: 4-154405-A-27.wav
+PROMPT: The audio contains the distinct sound of **scrubbing**. It sounds like a brush or a rough pad is being moved back and forth vigorously against a surface, creating a continuous, rhythmic scratching/scrubbing noise.
+---
+FILE: 2-76408-C-22.wav
+PROMPT: The audio primarily features **clapping**.
+
+Here's a detailed breakdown:
+
+*   **0:00 - 0:04**: Continuous, rhythmic, and relatively fast clapping. It sounds like multiple people clapping in unison, creating a solid, distinct percussive sound throughout the duration of the clip. The rhythm is quite steady and consistent.
+---
+FILE: 5-232272-A-44.wav
+PROMPT: The audio features a continuous, heavy **engine noise**. It sounds like a large, powerful engine, possibly a diesel engine, characterized by a distinct **chugging** or **thumping** rhythm and a deep, low-frequency rumble. The sound is consistent throughout the clip.
+---
+FILE: 1-172649-F-40.wav
+PROMPT: The audio features the distinct sounds of a heavy vehicle's engine and a forceful impact.
+
+Here's a detailed transcription:
+
+*   **0:00 - 0:02:** A prominent, deep **heavy engine rumble** is present, characteristic of a large truck or piece of machinery. The engine sound maintains a consistent, powerful hum, possibly indicating idling or slow movement.
+*   **0:02 - 0:03:** A clear, solid **heavy thump** or **clunk** occurs. This sounds like a substantial object impacting a surface or another object with force.
+*   **0:03 - 0:04:** The **heavy engine rumble** continues, fading slightly towards the end of the recording.
+---
+FILE: 4-189836-A-22.wav
+PROMPT: The audio contains the sound of **applause**.
+
+It starts with a distinct clap, followed by a series of individual, well-spaced claps, suggesting a small group or sparse applause rather than a large, continuous wave. The rhythm is somewhat irregular, with slight pauses between some claps. The sound itself indicates a relatively close-up recording of the clapping.
+---
+FILE: 3-68630-A-40.wav
+PROMPT: The audio features a **very loud, high-pitched, sustained mechanical whining or screeching sound**. It begins immediately at the start of the clip and continues without significant change in pitch or intensity until the audio ends. The sound has a piercing quality, suggestive of industrial machinery, a powerful drill, or a similar high-frequency tool in operation.
+---
+FILE: 2-120586-A-6.wav
+PROMPT: The audio features the distinct sound of a rooster crowing.
+
+Here's a detailed transcription:
+
+*   **0:00 - 0:03**: A clear, loud sequence of rooster crows. There are multiple, somewhat overlapping crows, characteristic of a rooster's vocalization, ending abruptly.
+---
+FILE: 2-89516-A-37.wav
+PROMPT: The audio contains the sound of a **bell ringing repeatedly**. It's a clear, distinct "ding" sound, struck several times in quick succession. It has a metallic, resonant quality, reminiscent of a service bell or a bicycle bell.
+---
+FILE: 2-104105-A-19.wav
+PROMPT: The audio primarily features the continuous sound of **heavy rain**, accompanied by multiple distinct instances of **thunder**.
+
+Here's a breakdown:
+
+*   **0:00 - 0:04.444**: The constant, immersive sound of **heavy rainfall** is present throughout the entire clip, creating an ambient backdrop.
+*   **0:00.600 - 0:01.300**: A relatively **distant rumble of thunder** is heard, starting quietly and fading.
+*   **0:01.800 - 0:02.500**: Another **rumble of thunder** occurs, slightly more pronounced than the first, but still distant.
+*   **0:03.000 - 0:04.000**: A third, more **sustained and distinct rumble of thunder** is heard, potentially closer than the previous ones, which then gradually fades into the sound of rain.
+---
+FILE: 3-187549-A-6.wav
+PROMPT: The audio segment features continuous sounds typically associated with a chicken coop or farmyard. There is a prominent **clucking** sound that occurs frequently throughout the entire clip, interspersed with a few distinct **squawks** and one clear **rooster crow**. The overall impression is that of chickens moving around and vocalizing.
+
+Here's a breakdown:
+
+*   **0:00 - 0:01**: A background of general chicken clucking and soft vocalizations.
+*   **0:01**: A clear, short chicken **cluck**.
+*   **0:01 - 0:02**: Continued general clucking.
+*   **0:02**: A distinct chicken **squawk**.
+*   **0:02 - 0:03**: More clucking sounds.
+*   **0:03**: Another clear chicken **squawk**.
+*   **0:03 - 0:04**: A loud, clear **rooster crow** is heard.
+*   **0:04**: The crow is followed immediately by a rapid succession of chicken **clucks** that continue until the end of the clip.
+---
+FILE: 5-219242-A-37.wav
+PROMPT: The audio features a continuous, high-pitched, digital alarm sound. It consists of rapid, repetitive beeps, typical of a timer or a digital alarm clock that has reached its set time. The sound is consistent in pitch and rhythm throughout the duration.
+---
+FILE: 3-103401-A-33.wav
+PROMPT: The audio primarily features distinct **scraping and shuffling sounds**.
+
+Here's a breakdown:
+
+*   **0:00 - 0:01:** The audio begins with an immediate, sharp **scraping or scratching sound**, quickly followed by more sustained **shuffling and rubbing noises**.
+*   **0:01 - 0:03:** The **shuffling and scraping continues**, becoming more pronounced and rhythmic, suggesting an object being moved back and forth or around on a surface. There's a slight increase in intensity around 0:02.
+*   **0:03 - 0:04:** The **scraping and shuffling sounds gradually diminish** and fade out by the end of the clip.
+
+Throughout the audio, there's also a very **faint, low-level ambient hum or static** present in the background.
+---
+FILE: 5-160614-B-48.wav
+PROMPT: The audio features a series of distinct sounds characteristic of **firecrackers** or **small fireworks**.
+
+It begins with a noticeable sizzling and crackling sound, reminiscent of a fuse burning or a small fire. This rapidly gives way to a sequence of sharp, percussive "pops" and "snaps." These explosions vary slightly in intensity, with some being quick, sharp cracks and others having a slightly fuller "bang" quality. The pops occur in quick succession, sometimes in rapid clusters, followed by brief pauses, before more explosions resume.
+
+The overall impression is of multiple small explosive devices detonating in a staggered fashion, typical of a string of firecrackers. The sequence concludes with a final pop and a trailing crackle before fading to silence.
+---
+FILE: 1-211527-B-20.wav
+PROMPT: The audio features the distinct sounds of a cat.
+
+Here's a detailed transcription:
+
+*   **0:00 - 0:04**: A continuous, deep **purring** sound is present throughout the entire clip, indicating the cat is content.
+*   **0:01 - 0:04**: Overlapping with the purring, the cat produces a series of soft, trilling **chirp-meows** or **mrrp** sounds. These are gentle, vocal expressions, characteristic of a cat communicating softly or acknowledging something.
+*   **0:01 - 0:04**: There's also a subtle **rustling** or **shifting** sound, possibly from the cat moving its body or rubbing against a surface. This sound accompanies the purring and vocalizations.
+---
+FILE: 2-78781-A-47.wav
+PROMPT: The audio features a distinct **whoosh** sound. It begins abruptly, continues for several seconds, and then fades out. The sound suggests something passing by very quickly, like a fast-moving vehicle or an object cutting through the air.
+---
+FILE: 4-198360-B-49.wav
+PROMPT: The audio features the distinct sound of **sanding**.
+
+Here's a breakdown:
+
+*   **0:00 - 0:01:** A long, continuous sanding stroke, with a clear, sustained friction sound.
+*   **0:01 - 0:02:** A shorter, distinct sanding stroke.
+*   **0:02 - 0:04:** A series of rapid, successive sanding movements, each one relatively short.
+
+The overall impression is consistent with someone sanding a surface, likely wood, with an abrasive tool like sandpaper or a sanding block. The sound is characterized by the friction of the abrasive material against the surface.
+---
+FILE: 3-115387-C-47.wav
+PROMPT: The audio features the distinct sound of a **propeller plane**.
+
+Here's a detailed transcription:
+
+*   **0:00 - 0:01:** A faint, low-pitched hum and rumble begin, indicating the distant presence of an engine, likely a propeller aircraft.
+*   **0:01 - 0:03:** The sound gradually increases in volume and clarity, with the characteristic "whirring" or "thrumming" of propellers becoming more pronounced, alongside the steady drone of the engine. The plane appears to be approaching.
+*   **0:03 - 0:04:** The sound reaches its peak intensity, a clear and consistent propeller plane engine noise, as if passing directly overhead or nearby.
+*   **0:04 onwards:** The sound begins to slowly fade, though still audible, suggesting the plane is moving away or receding into the distance.
+---
+FILE: 4-156843-A-21.wav
+PROMPT: The audio contains:
+
+*   **0:00 - 0:00**: A brief inhale.
+*   **0:00 - 0:01**: A distinct cough.
+---
+FILE: 2-70939-A-42.wav
+PROMPT: The audio contains a continuous, high-pitched **wailing siren sound**. It oscillates rapidly between higher and lower frequencies, characteristic of an emergency vehicle siren. The sound is present throughout the entire duration of the clip.
+---
+FILE: 2-140841-A-30.wav
+PROMPT: The audio contains a sharp, high-pitched metallic strike, followed by a brief, decaying ring. It sounds like a single "ding" or "tink" sound, possibly from a small metal object or a light percussion instrument like a triangle or a small bell.
+---
+FILE: 5-233605-A-39.wav
+PROMPT: The audio features two distinct percussive sounds:
+
+*   **0:00.023 - 0:00.173**: A very sharp, loud "whack" or "slap" sound, suggesting a forceful impact.
+*   **0:00.893 - 0:01.093**: This is followed by a duller, softer "thud" or "thump," likely a secondary impact or an object falling.
+---
+FILE: 2-106014-A-44.wav
+PROMPT: The audio contains the continuous sound of a **train**, characterized by a steady, rumbling, and clattering noise throughout the clip.
+---
+FILE: 1-65483-A-13.wav
+PROMPT: The audio primarily features a continuous, prominent **insect buzzing** sound throughout its duration.
+
+Here's a detailed breakdown:
+
+*   **0:00 - 0:04**: A distinct, low-frequency buzzing sound, characteristic of a large flying insect (e.g., a bee, wasp, or large beetle), is present from the beginning to the end of the clip. It has a consistent volume and a noticeable whirring quality, suggesting close proximity to the microphone.
+*   **Throughout (subtle)**: Beneath the prominent buzzing, there is a very faint, continuous, high-pitched background hum or whine, possibly an ambient electrical sound or distant environmental noise. This is very subtle compared to the insect buzz.
+*   **Overall**: The soundscape is dominated by the persistent, close-up buzz of an insect.
+---
+FILE: 5-9032-A-0.wav
+PROMPT: The audio primarily features a series of rapid, high-pitched barks, characteristic of a small dog.
+
+Here's a detailed breakdown:
+
+*   **0:00 - 0:02:** A sequence of quick, sharp, and high-pitched barks. The barks occur in rapid succession, with individual "yip" sounds often blending into a continuous, excited barking pattern.
+*   **0:02 - 0:05:** Silence.
+---
+FILE: 4-172500-A-27.wav
+PROMPT: The audio contains a continuous, high-pitched mechanical **whirring** or **vibrating** sound, similar to that of a small motor, fan, or electronic device in operation. The sound remains relatively consistent throughout the clip, with minor fluctuations in intensity or texture, but no distinct breaks or changes in the overall character of the sound.
+---
+FILE: 2-59321-A-49.wav
+PROMPT: The audio features a continuous and vigorous sound of **sawing**.
+
+The sawing sound is characterized by:
+*   A rhythmic, abrasive **rasping and grating** quality, suggesting friction as a blade cuts through material.
+*   A prominent **high-frequency "zzzz-shhh"** sound, indicating the tearing of material.
+*   A subtle, lower-frequency **percussive or "thudding"** element that marks the back-and-forth motion of the saw.
+
+The sound is consistent and sustained throughout the entire 4-second clip, implying a continuous cutting action, likely through wood.
+---
+FILE: 2-70936-A-42.wav
+PROMPT: The audio features the distinct sound of an emergency vehicle siren, specifically a "wail" or "yelp" siren pattern.
+
+Here's a detailed breakdown:
+
+*   **0:00 - 0:03:** The siren is clearly audible, characterized by its continuously rising and falling pitch. It has a rhythmic, almost cyclical pattern of ascending and descending tones, typical of a police, ambulance, or fire truck siren.
+*   **0:03 - 0:04:** The siren cuts off abruptly.
+
+The overall impression is that of an emergency vehicle passing by or operating nearby.
+---
+FILE: 5-209719-A-24.wav
+PROMPT: The audio contains a single cough.
+
+**Transcription:**
+
+[00:00] *Cough*
+---
+FILE: 5-244315-A-6.wav
+PROMPT: The audio primarily features the sounds of **chickens**.
+
+Here's a detailed breakdown:
+
+*   **0:00 - 0:04:** Consistent and varied **chicken vocalizations** dominate the audio. These include:
+    *   **Clucking:** Frequent, rhythmic clucking sounds are present throughout.
+    *   **Agitated calls/squawks:** There are also some more assertive or agitated chicken calls, sounding like short squawks or more intense vocalizations, particularly noticeable around the 0:02-0:03 mark.
+    *   **Wing flapping:** Intermittently, the distinct sound of **chicken wings flapping** can be heard, suggesting movement or activity from the birds.
+
+The overall impression is that of a flock of chickens being active, possibly feeding or moving around.
+---
+FILE: 4-175000-A-40.wav
+PROMPT: The audio features a continuous **low-frequency rumble** or **hum** throughout the entire clip. It has a steady, consistent presence, suggesting the sound of machinery, an engine, or a continuous background vibration. No speech or distinct events are present; it is solely this deep, rumbling sound.
+---
+FILE: 5-182007-A-36.wav
+PROMPT: The audio features a continuous, high-pitched mechanical hum or whine. The sound starts abruptly and persists throughout the clip. Its pitch and intensity fluctuate notably, starting with a steady hum that then rises in pitch and volume, slightly dips, and then rises again more prominently towards the end of the clip before abruptly cutting off. It strongly resembles the sound of a small electric motor, a cooling fan, or a drone/UAV in operation. The overall impression is one of active, high-frequency machinery.
+---
+FILE: 4-175846-A-43.wav
+PROMPT: The audio features a **muted trumpet** playing a short, ascending, and then slightly descending musical phrase with a distinct "wah-wah" effect. The sound is bright but muffled, characteristic of a brass instrument played with a plunger or harmon mute.
+---
+FILE: 1-18810-A-49.wav
+PROMPT: The audio features a series of distinct, rhythmic scraping sounds, characteristic of an abrasive material being rubbed against a surface.
+
+Each scraping motion is elongated and resonant, followed by a quicker, less pronounced return stroke. This creates a deliberate, back-and-forth friction sound. The texture of the sound is rough and gritty, strongly suggesting the action of sanding, possibly sandpaper on wood or a similar woodworking process.
+
+There are approximately four complete, prominent scraping strokes audible within the recording.
+---
+FILE: 2-209476-A-25.wav
+PROMPT: The audio features a sequence of **rapid, percussive footsteps on a hard surface**, likely an indoor floor such as wood or tile. The footsteps create distinct thudding sounds, moving quickly at first, then slowing slightly before stopping.
+---
+FILE: 5-185579-A-41.wav
+PROMPT: The audio features a distinct **engine revving** sound.
+
+It begins with a low-to-mid frequency engine idle, which then rapidly and intensely accelerates to a very high-pitched, loud rev. This high-frequency, powerful engine sound dominates the middle part of the clip, characterized by a forceful, almost screaming whine. It then quickly decelerates, dropping in pitch and volume before fading out.
+
+The sound is characteristic of a small, powerful internal combustion engine, such as a chainsaw, leaf blower, or high-performance weed trimmer, undergoing a rapid throttle burst and release.
+---
+FILE: 1-28005-A-18.wav
+PROMPT: The audio features the prominent sound of **turbulent water**.
+
+It begins with a sudden, loud **gush and splash of water**, as if a significant volume of water is abruptly released or disturbed. This is immediately followed by a continuous, **heavy flow of water**, characterized by intense **splashing, gurgling, and bubbling** sounds. The water sounds remain turbulent and strong throughout the duration, gradually diminishing in intensity and volume towards the very end before fading out.
+---
+FILE: 1-4211-A-12.wav
+PROMPT: The audio features a rapid succession of distinct, percussive keystrokes, characteristic of a mechanical typewriter operating quickly. This typing continues consistently from the beginning until approximately 0:03. At 0:03, the typing is immediately followed by a clear, metallic bell ring, similar to a typewriter's carriage return bell, which then fades out quickly.
+---
+FILE: 4-59579-B-20.wav
+PROMPT: The audio features a distinct **baby crying** sound.
+
+Here's a breakdown:
+*   **00:00 - 00:02.5:** A continuous, high-pitched, and distressed **baby wail** and cry. It has a distinctive "wah-wah" pattern typical of an infant's cry, with slight variations in intensity. The sound starts abruptly, continues with a sustained, urgent quality, and then fades out quickly at the end.
+---
+FILE: 3-105236-A-7.wav
+PROMPT: The audio primarily features a distinct **insect buzzing sound**. It sounds like a large flying insect, possibly a bee or a fly, in close proximity. The buzzing has a somewhat irregular rhythm, suggesting the insect is moving or flying in an agitated manner.
+---
+FILE: 3-112397-A-9.wav
+PROMPT: The audio features a distinct **elephant vocalization**.
+
+It begins with a low, rumbling, guttural sound, suggesting a build-up of vocal energy. This quickly escalates into a powerful and resonant **trumpet**, characteristic of an elephant's roar. The trumpet is loud and full-bodied, rising significantly in pitch and intensity before gradually trailing off and decreasing in volume towards the end of the clip. The sound has a deep, almost brassy quality, conveying immense power.
+---
+FILE: 1-28135-B-11.wav
+PROMPT: The audio features the continuous, immersive sound of **ocean waves**.
+
+From the very beginning at **0:00** and persisting throughout the entire clip until **0:04**, there is a consistent and rhythmic pattern of waves. You can clearly hear the **swelling and building of the waves**, followed by their **crashing and washing** sound as they break, likely on a shore. The sound is rich and full, characteristic of a natural coastal environment. There are no other distinct sounds such as voices, music, or other environmental elements audible above the prominent wave sounds.
+---
+FILE: 4-163609-B-16.wav
+PROMPT: The audio features a consistent, low-frequency mechanical hum or buzz, indicative of machinery or an engine running.
+
+Here's a detailed transcription:
+
+*   **0:00 - 0:01**: A distinct, percussive "thump" or "clunk" sound occurs, immediately followed by the onset of a deep, continuous hum/buzz. This hum has a resonant quality, suggesting a large mechanical source or a strong electrical transformer.
+*   **0:01 - 0:04**: The deep hum/buzz continues steadily throughout this segment. It maintains its low frequency and intensity, with only very subtle fluctuations that suggest the continuous operation of a motor or similar apparatus.
+*   **0:04**: The sound abruptly ends.
+---
+FILE: 2-166644-C-2.wav
+PROMPT: The audio features the distinct sounds of a pig. It begins with a rapid succession of **snorts** and **sharp grunts**, sounding like "oink-grunt-grunt" around the 0:00-0:01 mark. This is immediately followed by more **guttural grunts** and **heavy breathing** around 0:01-0:02, suggesting exertion or movement. There's a deep, **rumbling grunt**, almost a "huff," around 0:02-0:03, as if the pig is pushing something. The sequence concludes with a **sustained, deep grunt** that fades out around 0:03-0:04.
+---
+FILE: 3-128512-A-47.wav
+PROMPT: The audio features the consistent sound of an aircraft throughout its duration (0:00-0:04). This includes a low-frequency rumble mixed with a distinct higher-pitched whirring or chopping sound, characteristic of a helicopter or a propeller-driven aircraft. The sound is steady and does not appear to significantly approach or recede within the short clip.
+---
+FILE: 4-107122-A-33.wav
+PROMPT: The audio features a continuous, high-pitched, and somewhat wavering siren-like sound. It begins abruptly at the start of the clip and persists throughout, ending with an abrupt cut-off. The sound is consistent with a vehicle siren or a mechanical alarm.
+---
+FILE: 1-76831-A-42.wav
+PROMPT: The audio features a continuous siren sound, typical of an emergency vehicle like a police car or ambulance.
+
+Here's a breakdown:
+
+*   **0:00 - 0:03:** The siren begins, characterized by a rapid, undulating pitch, oscillating between higher and lower frequencies. This creates the "whoop-whoop" or "wee-woo" effect often associated with emergency services.
+*   **0:03 - 0:04:** The siren continues its oscillation, but then abruptly cuts off.
+---
+FILE: 3-182025-A-30.wav
+PROMPT: The audio features knocking sounds. There is a rapid succession of three distinct knocks, followed by a slight pause, and then a final, heavier knock. The sound is consistent with someone knocking on a wooden surface, possibly a door or table.
+---
+FILE: 2-76868-A-6.wav
+PROMPT: The audio exclusively features the sound of a **rooster crowing**. There are several distinct and loud crows throughout the clip.
+---
+FILE: 4-181955-C-3.wav
+PROMPT: The audio features the loud, aggressive sounds of a vehicle, most likely a car, accelerating rapidly, revving its engine, and losing tire traction, suggesting drifting or performing a burnout.
+
+*   **0:00 - 0:01**: The audio begins with the immediate, high-pitched revving of a powerful engine, accompanied by distinct and prolonged tire squealing.
+*   **0:01 - 0:02**: The engine continues to rev at high RPMs with the tire squeal persisting, indicating sustained aggressive maneuvering or drifting.
+*   **0:02 - 0:03**: There's a slight change in the engine's pitch, possibly a gear shift or a momentary lift off the throttle, quickly followed by another surge of acceleration and renewed, loud tire squealing.
+*   **0:03 - 0:04**: The engine revs intensely once more, with continuous tire squealing, before the sound begins to dissipate slightly towards the end.
+---
+FILE: 2-117271-A-0.wav
+PROMPT: The audio features a dog barking. The barks begin as distinct, sharp sounds, then transition into a more rapid and agitated series of barks, accompanied by growling or a guttural vocalization, suggesting a heightened state of arousal or territoriality.
+---
+FILE: 1-85909-A-29.wav
+PROMPT: The audio primarily features the sound of **slurping liquid**. It sounds like someone is actively drinking, perhaps through a straw or from a container, with distinct slurping and possibly gulping noises. There are a few intermittent slurps throughout the short clip.
+---
+FILE: 3-140199-C-8.wav
+PROMPT: The audio contains the distinct sound of **cattle lowing (mooing)**. It is a single, clear, and sustained "moo" sound.
+---
+FILE: 5-199284-B-45.wav
+PROMPT: The audio features the distinct sounds of a train.
+
+*   **0:00 - 0:01:** The clip begins with a loud, deep, rhythmic rumbling sound, characteristic of a heavy train moving along tracks. The intensity of the rumbling seems to be increasing slightly.
+*   **0:01 - 0:03:** A prolonged, high-pitched train horn or whistle blares loudly over the continuous, powerful rumbling. The rumbling also sounds like it's accelerating or the train is drawing closer.
+*   **0:03 - 0:04:** The train horn abruptly cuts off. The deep rumbling continues for a very brief moment before also fading out as the audio clip ends.
+---
+FILE: 2-66205-A-23.wav
+PROMPT: The audio contains a single, very short, and intense vocalization.
+
+**Transcription:**
+
+*   **0:00 - 0:01:** [Sudden, high-pitched, strained vocalization, like a yelp or gasp of effort/distress]
+*   **0:01 - 0:04:** [Silence]
+---
+FILE: 3-151273-A-35.wav
+PROMPT: The audio features a continuous, rapid, and cyclical **whirring** or **spinning** sound, strongly resembling a **washing machine on a high-speed spin cycle**.
+
+There's a prominent **whooshing** or **rushing** quality intertwined with the whirring, suggesting the movement of air or water at high velocity. The sound maintains a consistent, fast tempo and intensity throughout the clip, cutting off abruptly at the end.
+---
+FILE: 5-252248-A-34.wav
+PROMPT: The audio contains two distinct sounds:
+
+*   **0:00 - 0:00.2:** A sharp, percussive "pop" sound, similar to a cork popping or a quick, loud click.
+*   **0:00.2 - 0:03.9:** Silence.
+*   **0:03.9 - 0:04.0:** A very brief, faint "click" sound.
+---
+FILE: 4-149940-B-5.wav
+PROMPT: The audio features the distinct vocalizations of a cat.
+
+*   **0:00 - 0:01:** A plaintive, drawn-out meow begins, transitioning into a continuous, rumbling vocalization, characteristic of a cat seeking attention or expressing a strong desire/discomfort. This vocalization has a slight trilling quality to it.
+*   **0:01 - 0:02:** The continuous, rumbling vocalization persists, with minor fluctuations in pitch and intensity.
+*   **0:02 - 0:03:** The rumbling vocalization continues, becoming slightly softer.
+*   **0:03 - 0:03.5:** A distinct, clear meow is heard, sounding like a direct plea or complaint.
+*   **0:03.5 - 0:04.0:** The sound fades out quickly after the final meow.
+---
+FILE: 3-154378-A-30.wav
+PROMPT: The audio contains the following sounds:
+
+*   **0:00 - 0:00.08:** A sharp, percussive "thwack" or "smack" sound, like something hitting a surface quickly.
+*   **0:00.11 - 0:00.60:** A soft, rustling or shuffling sound, possibly fabric or paper being moved gently.
+*   **0:00.70 - 0:00.90:** Another short, sharp "thwack" or "smack" sound, similar to the first, but perhaps slightly softer.
+*   **0:01.30 - 0:01.50:** A very faint, soft rustle or scrape.
+*   **0:04.10 - 0:04.22:** A final, distinct "thwack" or "smack" sound, similar to the initial one.
+---
+FILE: 5-200334-A-1.wav
+PROMPT: The audio features the distinct sound of a **rooster crowing**. The crow is loud and clear, occurring prominently from the beginning of the clip.
+---
+FILE: 5-215005-A-32.wav
+PROMPT: The audio primarily features the sound of **typing**. It's a continuous, rapid typing sound, suggestive of someone typing quickly on a keyboard. There's a consistent rhythm to the key presses throughout the clip.
+---
+FILE: 5-103416-A-2.wav
+PROMPT: The audio features a very loud, high-pitched, and sustained sound effect.
+
+The sequence of events is as follows:
+*   **0:00 - 0:00.2:** A very brief, sharp, and high-pitched "wee-ooo" sound, almost like a quick intake of breath or a short, ascending vocalization, immediately preceding the main sound.
+*   **0:00.2 - 0:01.8:** This transitions instantly into an extremely loud, piercing, and sustained wail or screech. It has a complex timbre, combining elements of a distressed human or animal shriek with a metallic, resonant screech (similar to tires screeching or a mechanical alarm). The sound maintains a very high volume and intensity throughout its duration, with a slightly fluctuating but consistently high pitch.
+*   **0:01.8:** The sound abruptly cuts off.
+
+Overall, it's a very jarring and attention-grabbing sound, often used for dramatic effect or to signify surprise, alarm, or extreme distress.
+---
+FILE: 1-64398-B-41.wav
+PROMPT: The audio features a continuous, high-pitched **engine sound**, strongly resembling that of a **chainsaw** or a similar power tool.
+
+Here's a breakdown:
+*   **0:00 - 0:00.8:** The sound begins with a distinct, sustained, high-revving engine sound, characterized by a mechanical buzzing and whirring quality.
+*   **0:00.8 - 0:01.5:** There is a noticeable increase in the engine's RPM and intensity. The pitch rises slightly, suggesting the engine is accelerating or under a heavier load, producing a more pronounced, aggressive whirring sound.
+*   **0:01.5 - 0:04.4:** The high-pitched, fast-revolving engine sound continues consistently at an elevated level, maintaining its characteristic buzzing, mechanical quality until the audio ends.
+---
+FILE: 5-198891-B-8.wav
+PROMPT: The audio primarily features the distinct sound of **sheep bleating**. There are multiple bleats throughout the short clip, sounding like a small group or an active individual sheep vocalizing several times.
+---
+FILE: 4-156227-A-9.wav
+PROMPT: The audio features continuous **bird vocalizations**. Specifically, it sounds like a series of distinct **caw-like calls**, consistent with the vocalizations of a **crow or a similar corvid**. The calls are present throughout the entire duration of the clip.
+---
+FILE: 5-212736-A-17.wav
+PROMPT: The audio primarily features the continuous sound of **liquid being poured**. It has a steady, flowing quality, consistent with water or a similar liquid being dispensed.
+---
+FILE: 5-218980-A-30.wav
+PROMPT: The audio contains two distinct percussive sounds:
+
+*   **0:00.050 - 0:00.350**: A clear, heavy **thump** or **bang**.
+*   **0:00.750 - 0:00.850**: A short, sharp **click** sound.
+---
+FILE: 1-51170-A-18.wav
+PROMPT: The audio segment contains sounds primarily related to water.
+
+Here's a detailed transcription:
+
+*   **[00:00.000 - 00:00.300]** A distinct, heavy **thud** or **clunk** sound.
+*   **[00:00.300 - 00:01.500]** An immediate, intense **rush of water** begins, highly turbulent with prominent **splashing** and **gurgling** sounds, indicative of a large volume of water being released or poured rapidly.
+*   **[00:01.500 - 00:03.700]** The sound evolves into continuous, heavy **water pouring**, accompanied by steady **gurgling** and **sloshing** sounds, suggesting water filling a container or flowing consistently.
+*   **[00:03.700 - 00:04.000]** The sound of water rapidly diminishes and ceases, concluding with a final, quick **gurgle**.
+*   **[00:04.000 - 00:04.200]** Silence.
+---
+FILE: 4-187384-A-34.wav
+PROMPT: The audio contains two distinct mechanical clicking sounds:
+
+*   **0:00 - 0:00.200:** A sharp, metallic "click" sound.
+*   **0:00.600 - 0:00.700:** A softer, slightly duller "clack" sound, occurring shortly after the first click.
+---
+FILE: 4-140034-A-46.wav
+PROMPT: The audio features the distinct, slow, and resonant strikes of a large bell, likely a church bell, chiming at regular intervals.
+
+0:00 - [Deep, resonant bell strike]
+0:00 - [Deep, resonant bell strike]
+0:01 - [Deep, resonant bell strike]
+0:02 - [Deep, resonant bell strike]
+0:03 - [Deep, resonant bell strike]
+---
+FILE: 1-54505-A-21.wav
+PROMPT: The audio contains a prominent **pig-like snort** sound, possibly a very short, sharp sneeze or an exhalation with a strong nasal component, similar to a "huff" or "snort" that one might make. It's quite loud and distinct.
+---
+FILE: 3-155659-A-34.wav
+PROMPT: The audio contains a series of distinct sounds, likely mechanical or manual in nature:
+
+*   **0:00 - 0:01:** A sharp, percussive **click** sound, followed almost immediately by a softer, more muffled **thwack** or **clack**.
+*   **0:01 - 0:02:** A prominent, wet-sounding **squish** or **squeak**, as if something is being squeezed or moved with friction.
+*   **0:02 - 0:02.5:** A final, definitive **click** or **thwack**, similar to the initial sounds but perhaps slightly sharper.
+
+In summary, the sequence is: **Click-thwack, squish, click.**
+---
+FILE: 2-50668-A-41.wav
+PROMPT: The audio features distinct sounds of a powerful engine.
+
+Here's a detailed transcription:
+
+*   **0:00 - 0:01:** A prominent, deep engine sound begins, suggesting a powerful vehicle starting or running at a low idle.
+*   **0:01 - 0:02:** The engine sound continues, then quickly revs up briefly.
+*   **0:02 - 0:03:** The engine revs again, this time more sustained and aggressive, indicating a higher RPM.
+*   **0:03 - 0:04:** The engine sound continues to rev strongly before the audio clip ends.
+
+Overall, the audio depicts a powerful engine being started and subsequently revved multiple times.
+---
+FILE: 5-141683-A-35.wav
+PROMPT: The audio features a continuous, deep, and rhythmic **engine hum**. It sounds like a large engine, possibly from a boat or heavy machinery, operating at a consistent RPM. The hum is steady and pervasive throughout the entire clip, with a distinct low-frequency resonance and a noticeable pulsation.
+---
+FILE: 2-102568-A-35.wav
+PROMPT: The audio features a continuous **squeaking and grinding mechanical sound**. It has a high-pitched, somewhat irregular quality, suggesting friction from a rotating or moving part, possibly from a motor, wheel, or machinery experiencing wear or lack of lubrication. The sound is consistent throughout the clip.
+---
+FILE: 4-125929-A-40.wav
+PROMPT: The audio features the distinct sound of a **flying aircraft**, likely a **helicopter** or a large **drone**, characterized by a rhythmic **whirring and chopping** of its rotors.
+
+Here's a breakdown:
+
+*   **0:00 - 0:02**: The sound of the flying object is present, starting at a moderate volume and seemingly **approaching**, with the rhythmic whirring beginning to intensify.
+*   **0:02 - 0:03**: The aircraft sound reaches its **peak volume and clarity**, indicating it's passing close by or overhead. The rotor blades' distinct chopping sound is very prominent here.
+*   **0:03 - 0:04**: The sound begins to **recede and decrease in volume**, indicating the aircraft is moving away. The whirring and chopping gradually fade out towards the end of the clip.
+
+The overall impression is of an aircraft flying past the listener.
+---
+FILE: 3-112557-A-23.wav
+PROMPT: The audio primarily consists of **heavy, ragged breathing and gasps**. It sounds like someone is out of breath or hyperventilating.
+
+Here's a breakdown:
+*   **0:00 - 0:01:** Starts with a sharp, strained inhale followed by a shaky exhale.
+*   **0:01 - 0:02:** Another quick, shallow inhale.
+*   **0:02 - 0:03:** A very strong, almost violent gasp/inhale, followed by a sudden, forced exhale.
+*   **0:03 - 0:04:** Continues with rapid, somewhat quieter gasps and breaths.
+---
+FILE: 2-152964-A-31.wav
+PROMPT: The audio contains a single, distinct mechanical sound:
+
+- **00:00 - 00:01**: A sharp, percussive "thunk" or "clack" sound, indicative of a mechanical action like a button press or a quick, firm tap.
+---
+FILE: 1-51805-D-33.wav
+PROMPT: The audio file contains a sequence of distinct sounds:
+
+1.  **0:00 - 0:01.4**: A high-pitched, sustained whistle or squeal, reminiscent of a party blower or a slide whistle held at its highest note. It has a continuous, slightly wavering tone.
+2.  **0:01.4 - 0:02.0**: A brief moment of silence.
+3.  **0:02.0 - 0:02.1**: A sharp, distinct, percussive "pop" or "click" sound.
+4.  **0:02.1 - 0:03.7**: Immediately following the pop, a continuous, abrasive "scraping" or "grinding" sound begins. This sound is characterized by friction, like something being dragged or rubbed roughly against a surface. It gradually fades out over its duration.
+5.  **0:03.7 - 0:04.0**: Silence.
+---
+FILE: 4-212698-A-39.wav
+PROMPT: The audio contains a single, sharp, quick **ripping or tearing sound**.
+---
+FILE: 4-170247-A-12.wav
+PROMPT: The audio primarily consists of **fire crackling and roaring**.
+---
+FILE: 3-171041-A-38.wav
+PROMPT: The audio features a consistent, repetitive mechanical clicking sound, reminiscent of a large clock ticking or a metronome. The clicks maintain a steady rhythm throughout the 4-second duration of the recording.
+---
+FILE: 5-238938-A-27.wav
+PROMPT: The audio features continuous, prominent **slurping and lapping sounds**, consistent with someone consuming liquid very loudly, or a pet drinking water. There are distinct **wet, squishy mouth noises** throughout, suggesting the movement of liquid and saliva, potentially accompanied by some soft **gulping or swallowing sounds** towards the end as the liquid is ingested. The overall impression is one of active, noisy liquid consumption.
+---
+FILE: 1-27166-A-35.wav
+PROMPT: The audio features a continuous, loud, and high-pitched siren sound. The siren's pitch fluctuates, rising and falling in a rhythmic, wailing pattern throughout the entire clip. It has the characteristic sound of an emergency vehicle siren, specifically a "wail" or "yelp" type siren.
+---
+FILE: 2-102567-A-35.wav
+PROMPT: The audio primarily features a mechanical **whirring sound** that starts and then quickly winds down.
+
+Here's a breakdown:
+
+*   **0:00 - 0:01.5**: The whirring sound begins, gradually increasing in pitch and intensity, like a motor or fan spinning up.
+*   **0:01.5 - 0:02.5**: The whirring sound reaches its highest pitch and intensity, sustaining it briefly.
+*   **0:02.5 - 0:04**: The sound rapidly decreases in pitch and intensity, winding down and fading out quickly, characteristic of a mechanism decelerating to a stop.
+
+Overall, it sounds like a small motor or a spinning component that is quickly powered on and then powered off or allowed to coast to a halt.
+---
+FILE: 2-50667-A-41.wav
+PROMPT: The audio features the distinct sound of a **small engine**, most likely a **chainsaw**.
+
+Here's a breakdown:
+*   **0:00 - 0:01**: The engine starts and quickly revs up and down a few times.
+*   **0:01 - 0:02**: The engine revs higher and sustains a powerful, high-pitched whirring sound.
+*   **0:02 - 0:04**: The high-pitched rev continues intensely before abruptly cutting off.
+---
+FILE: 2-173559-A-39.wav
+PROMPT: The audio features a distinct sequence of sounds related to something breaking:
+
+*   **0:00 - 0:01**: A sharp, prominent **crashing** sound, strongly indicative of glass breaking.
+*   **0:01 - 0:02**: This is immediately followed by several quick, lighter **rattling** or **shattering** sounds, suggesting smaller pieces of the broken object falling and settling.
+*   **0:02 - 0:04**: The audio then becomes silent, apart from very subtle room ambiance.
+---
+FILE: 2-81112-A-34.wav
+PROMPT: The audio features the distinct sounds of a lighter being operated:
+
+*   **0:01.1 - 0:01.3**: A sharp **click** sound, indicating the lighter's lid being opened.
+*   **0:01.4 - 0:01.6**: A brief **flick** sound, consistent with the flint wheel being struck.
+*   **0:01.6 - 0:04.0**: A continuous, soft **hissing** or **sizzling** sound, indicating the lighter's flame burning. This sound gradually fades out.
+---
+FILE: 3-87936-B-46.wav
+PROMPT: The audio features the distinct sound of a **church bell ringing repeatedly**. Each strike produces a clear, resonant tone that gradually fades before the next strike. The ringing is rhythmic, with a consistent interval between each peal.
+---
+FILE: 5-250026-B-30.wav
+PROMPT: The audio features a series of percussive and frictional sounds, likely originating from someone interacting with a hard surface, such as a wooden desk or table.
+
+Here's a detailed breakdown:
+
+*   **0:00 - 0:00.2**: A single, distinct, resonant **knock**.
+*   **0:00.2 - 0:00.8**: A rapid succession of light, dry **taps** or **clicks**, almost like quick finger drumming or a small object quickly tapping.
+*   **0:00.8 - 0:01.3**: A short, high-pitched **scrape** or **skittering** sound, suggesting friction across the surface.
+*   **0:01.3 - 0:02.0**: A return to rapid, light **tapping/clicking**, similar to the earlier segment, maintaining a quick rhythm.
+*   **0:02.0 - 0:02.5**: Another distinct, high-pitched **scrape** or **skittering** sound, followed by an abrupt stop.
+*   **0:02.5 - 0:02.8**: A brief, rapid burst of light **taps**.
+*   **0:02.8 - 0:03.2**: A more solid, dull **thump** or heavier **knock**, followed by a very quick, light **tap**.
+*   **0:03.2 - 0:03.8**: A final, single, distinct **knock**, slightly softer than the initial one, concluding the sequence.
+---
+FILE: 4-194246-A-13.wav
+PROMPT: The audio features the following sounds:
+
+*   **0:00 - 0:00.3**: A soft, percussive **thump** or **clunk** sound.
+*   **0:00.3 - 0:02.5**: A continuous **engine hum** or **idling sound**, consistent in pitch and volume.
+*   **0:02.5 - 0:03.5**: The **engine sound briefly increases in pitch and volume**, indicating a slight rev or acceleration, before
+*   **0:03.5 - 0:04.1**: **settling back down** to a steady engine hum, similar to the initial idling state.
+---
+FILE: 2-69131-A-5.wav
+PROMPT: The audio features a sequence of four distinct, drawn-out cat meows. Each meow is prolonged and has a somewhat plaintive or insistent quality, sounding like a "mraowww" rather than a short "meow."
+
+Here's a breakdown:
+
+*   **0:00 - 0:01**: A long, drawn-out meow, high-pitched and slightly whining.
+*   **0:01 - 0:02**: Another similar meow, slightly shorter than the first.
+*   **0:02 - 0:03**: A third, extended meow, similar in tone and length to the first.
+*   **0:03 - 0:04**: The final meow, also extended and with the same plaintive character, concluding the sequence.
+
+The overall impression is of a cat vocalizing persistently, perhaps seeking attention or expressing a complaint.
+---
+FILE: 2-121978-A-29.wav
+PROMPT: The audio features a sequence of sounds:
+
+*   **0:00 - 0:01:** A brief, distinct sound of a **gasp**.
+*   **0:01 - 0:04:** The predominant sound is **swallowing**, which occurs multiple times in quick succession.
+*   **0:03 - 0:04:** Underlying the swallowing, there's a faint **breathing** sound, possibly a soft inhalation or exhalation.
+---
+FILE: 1-155858-E-25.wav
+PROMPT: The audio contains the distinct sound of **heavy, deliberate footsteps** on what appears to be a hard surface, possibly wood or concrete. There are approximately 8-9 clear steps, spaced somewhat evenly, suggesting a steady walking pace. Each step produces a clear, resonant impact.
+---
+FILE: 5-198278-C-7.wav
+PROMPT: The audio contains a distinct, high-pitched, and rapid **insect buzzing** sound. It sounds like a bee or a large fly buzzing very close to the microphone, characterized by a quick, oscillating whirring.
+---
+FILE: 4-172736-A-36.wav
+PROMPT: The audio features a continuous, deep hum and whirring sound indicative of heavy industrial machinery or equipment in operation. Overlaid on this background noise, there are distinct, sharp metallic clanking or striking sounds occurring at regular intervals.
+
+Here's a detailed breakdown:
+
+*   **00:00 - 00:04.450**: Continuous, loud, deep industrial machinery hum and whirring. This sound is constant throughout the clip, suggesting the continuous operation of large equipment.
+*   **00:00.180**: A sharp, distinct metallic **clank**.
+*   **00:01.040**: Another sharp, distinct metallic **clank**.
+*   **00:02.040**: Another sharp, distinct metallic **clank**.
+*   **00:03.040**: Another sharp, distinct metallic **clank**.
+*   **00:04.040**: The final sharp, distinct metallic **clank** heard in the clip.
+
+The metallic clanks occur almost precisely one second apart, suggesting a rhythmic mechanical action from the operating machinery.
+---
+FILE: 5-213836-D-9.wav
+PROMPT: The audio primarily features distinct human vocalizations, set against a continuous background hum.
+
+Here's a detailed breakdown:
+
+*   **0:00 - 0:01:** The audio begins with a very sharp, percussive vocalization that sounds like "HA!" or "HUH!", delivered with considerable force. It's an abrupt, emphatic exclamation.
+*   **0:01 - 0:02:** Immediately following, another forceful, slightly more sustained vocalization occurs, resembling "HEY!" or "HAH!". This sound carries a similar intensity to the first.
+*   **0:02 - 0:04:** The vocalizations transition into a longer, drawn-out "AAAHHHH" sound. This is less percussive and more sustained, suggesting a collective reaction, possibly a cheer, groan, or expression of effort from a group of people. The pitch of this sustained sound seems to slightly rise and then fall towards the end.
+*   **Throughout (0:00 - 0:04):** A consistent, low-frequency hum or drone is present in the background. It's not very prominent but provides a continuous, deep ambient layer beneath the vocalizations. It could be machinery, a distant crowd murmur, or a general environmental drone.
+
+**In summary:** The audio features prominent, emphatic human exclamations (likely from one or a few individuals) followed by a sustained collective vocalization (suggesting a crowd or group reaction), all occurring over a persistent background hum.
+---
+FILE: 1-30226-A-0.wav
+PROMPT: The audio appears to contain primarily dog barks.
+
+Here's a detailed transcription:
+
+*   **0:00 - 0:01**: (Low background ambient hum/noise)
+*   **0:01 - 0:02**: (Dog barks once loudly)
+*   **0:02 - 0:03**: (Dog barks again, slightly more intense)
+*   **0:03 - 0:04**: (Dog barks rapidly multiple times, almost yapping, sounds agitated or excited)
+---
+FILE: 2-54086-A-43.wav
+PROMPT: The audio features a series of distinct, short, high-pitched horn sounds, resembling multiple quick toots from a car horn or an air horn. There are five such sounds in total, occurring in rapid succession.
+
+Specifically:
+*   **0:00 - 0:00.3:** A short, high-pitched horn toot.
+*   **0:00.3 - 0:00.6:** A second, similar short horn toot immediately following the first.
+*   **0:01 - 0:01.3:** A third short horn toot, after a brief pause.
+*   **0:01.3 - 0:01.6:** A fourth short horn toot, immediately following the third.
+*   **0:01.7 - 0:02:** A fifth and final short horn toot, after a very brief pause.
+
+The sounds are clear, sharp, and have a slightly piercing quality.
+---

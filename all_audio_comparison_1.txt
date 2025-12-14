@@ -1,0 +1,267 @@
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: Audio_descriptions/Gemini_audio_prompts.csv with MODEL_TYPE: clip ====
+Matched 1982 files.
+Extracting text features...
+Mean similarity: 0.49922416
+Std: 0.10955876
+Min: 0.19356562
+Max: 0.7557007
+Matching Accuracy: 0.01917255297679112
+Recall@1: 0.0192
+Recall@5: 0.0858
+Recall@10: 0.1620
+Recall@20: 0.2901
+Recall@50: 0.4823
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: Audio_descriptions/Gemini_audio_visual_descriptions_full.csv with MODEL_TYPE: clip ====
+Matched 1930 files.
+Extracting text features...
+Mean similarity: 0.46100897
+Std: 0.09636675
+Min: 0.1553842
+Max: 0.77425164
+Matching Accuracy: 0.013989637305699482
+Recall@1: 0.0140
+Recall@5: 0.0596
+Recall@10: 0.1176
+Recall@20: 0.2000
+Recall@50: 0.3202
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: Audio_descriptions/esc50_captions_Wavcaps.csv with MODEL_TYPE: clip ====
+Matched 2000 files.
+Extracting text features...
+Mean similarity: 0.74852675
+Std: 0.103294685
+Min: 0.34113187
+Max: 0.9236051
+Matching Accuracy: 0.0225
+Recall@1: 0.0225
+Recall@5: 0.1155
+Recall@10: 0.2300
+Recall@20: 0.4435
+Recall@50: 0.8005
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: Audio_descriptions/audio_captions_CLAP.txt with MODEL_TYPE: clip ====
+Matched 2000 files.
+Extracting text features...
+Mean similarity: 0.7006924
+Std: 0.106374785
+Min: 0.3408518
+Max: 0.8802475
+Matching Accuracy: 0.021
+Recall@1: 0.0210
+Recall@5: 0.1070
+Recall@10: 0.2150
+Recall@20: 0.4185
+Recall@50: 0.7860
+==== Comparing GT: Audio_descriptions/Gemini_audio_prompts.csv with CAP: Audio_descriptions/Gemini_audio_visual_descriptions_full.csv with MODEL_TYPE: clip ====
+Matched 1912 files.
+Extracting text features...
+Mean similarity: 0.5159808
+Std: 0.10019058
+Min: 0.22149698
+Max: 0.8345282
+Matching Accuracy: 0.01882845188284519
+Recall@1: 0.0188
+Recall@5: 0.0753
+Recall@10: 0.1250
+Recall@20: 0.2186
+Recall@50: 0.3504
+==== Comparing GT: Audio_descriptions/Gemini_audio_prompts.csv with CAP: Audio_descriptions/esc50_captions_Wavcaps.csv with MODEL_TYPE: clip ====
+Matched 1982 files.
+Extracting text features...
+Mean similarity: 0.4972906
+Std: 0.10812491
+Min: 0.1931395
+Max: 0.80229014
+Matching Accuracy: 0.013118062563067608
+Recall@1: 0.0146
+Recall@5: 0.0661
+Recall@10: 0.1297
+Recall@20: 0.2301
+Recall@50: 0.4390
+==== Comparing GT: Audio_descriptions/Gemini_audio_prompts.csv with CAP: Audio_descriptions/audio_captions_CLAP.txt with MODEL_TYPE: clip ====
+Matched 1982 files.
+Extracting text features...
+Mean similarity: 0.50615925
+Std: 0.1129585
+Min: 0.18960053
+Max: 0.7971805
+Matching Accuracy: 0.01160443995963673
+Recall@1: 0.0116
+Recall@5: 0.0646
+Recall@10: 0.1261
+Recall@20: 0.2301
+Recall@50: 0.4410
+==== Comparing GT: Audio_descriptions/Gemini_audio_visual_descriptions_full.csv with CAP: Audio_descriptions/esc50_captions_Wavcaps.csv with MODEL_TYPE: clip ====
+Matched 1930 files.
+Extracting text features...
+Mean similarity: 0.48602885
+Std: 0.101422876
+Min: 0.18227938
+Max: 0.76117444
+Matching Accuracy: 0.008808290155440414
+Recall@1: 0.0057
+Recall@5: 0.0435
+Recall@10: 0.0891
+Recall@20: 0.1689
+Recall@50: 0.3280
+==== Comparing GT: Audio_descriptions/Gemini_audio_visual_descriptions_full.csv with CAP: Audio_descriptions/audio_captions_CLAP.txt with MODEL_TYPE: clip ====
+Matched 1930 files.
+Extracting text features...
+Mean similarity: 0.49954775
+Std: 0.10209402
+Min: 0.18567015
+Max: 0.7647389
+Matching Accuracy: 0.007253886010362694
+Recall@1: 0.0078
+Recall@5: 0.0477
+Recall@10: 0.0891
+Recall@20: 0.1658
+Recall@50: 0.3290
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: Audio_descriptions/Gemini_audio_prompts.csv with MODEL_TYPE: imagebind ====
+Matched 1982 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.1843982
+Mean similarity: 0.44560915
+Std: 0.1397689
+Min: 0.12989204
+Max: 0.7910915
+Matching Accuracy: 0.019677093844601413
+Recall@1: 0.0197
+Recall@5: 0.0903
+Recall@10: 0.1680
+Recall@20: 0.3007
+Recall@50: 0.4702
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: Audio_descriptions/Gemini_audio_visual_descriptions_full.csv with MODEL_TYPE: imagebind ====
+Matched 1930 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.15695494
+Mean similarity: 0.33975774
+Std: 0.114232406
+Min: 0.045798406
+Max: 0.7342529
+Matching Accuracy: 0.013471502590673576
+Recall@1: 0.0135
+Recall@5: 0.0601
+Recall@10: 0.1078
+Recall@20: 0.1860
+Recall@50: 0.2912
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: Audio_descriptions/esc50_captions_Wavcaps.csv with MODEL_TYPE: imagebind ====
+Matched 2000 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.24381453
+Mean similarity: 0.63397324
+Std: 0.1645275
+Min: 0.18119246
+Max: 0.8978967
+Matching Accuracy: 0.023
+Recall@1: 0.0225
+Recall@5: 0.1150
+Recall@10: 0.2245
+Recall@20: 0.4330
+Recall@50: 0.7825
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: Audio_descriptions/audio_captions_CLAP.txt with MODEL_TYPE: imagebind ====
+Matched 2000 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.24338834
+Mean similarity: 0.5569334
+Std: 0.16780534
+Min: 0.08391738
+Max: 0.8440548
+Matching Accuracy: 0.0205
+Recall@1: 0.0205
+Recall@5: 0.1085
+Recall@10: 0.2085
+Recall@20: 0.3850
+Recall@50: 0.6835
+==== Comparing GT: Audio_descriptions/Gemini_audio_prompts.csv with CAP: Audio_descriptions/Gemini_audio_visual_descriptions_full.csv with MODEL_TYPE: imagebind ====
+Matched 1912 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.1570455
+Mean similarity: 0.53422326
+Std: 0.10428394
+Min: 0.18849164
+Max: 0.8114987
+Matching Accuracy: 0.021966527196652718
+Recall@1: 0.0220
+Recall@5: 0.0805
+Recall@10: 0.1323
+Recall@20: 0.2092
+Recall@50: 0.3363
+==== Comparing GT: Audio_descriptions/Gemini_audio_prompts.csv with CAP: Audio_descriptions/esc50_captions_Wavcaps.csv with MODEL_TYPE: imagebind ====
+Matched 1982 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.24379191
+Mean similarity: 0.48071155
+Std: 0.13459513
+Min: 0.07901743
+Max: 0.7978429
+Matching Accuracy: 0.012108980827447022
+Recall@1: 0.0106
+Recall@5: 0.0626
+Recall@10: 0.1367
+Recall@20: 0.2614
+Recall@50: 0.4985
+==== Comparing GT: Audio_descriptions/Gemini_audio_prompts.csv with CAP: Audio_descriptions/audio_captions_CLAP.txt with MODEL_TYPE: imagebind ====
+Matched 1982 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.24329866
+Mean similarity: 0.47762915
+Std: 0.14063586
+Min: 0.090844855
+Max: 0.79433614
+Matching Accuracy: 0.01564076690211907
+Recall@1: 0.0161
+Recall@5: 0.0671
+Recall@10: 0.1413
+Recall@20: 0.2513
+Recall@50: 0.4617
+==== Comparing GT: Audio_descriptions/Gemini_audio_visual_descriptions_full.csv with CAP: Audio_descriptions/esc50_captions_Wavcaps.csv with MODEL_TYPE: imagebind ====
+Matched 1930 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.24436766
+Mean similarity: 0.3827887
+Std: 0.114831604
+Min: 0.07395179
+Max: 0.74282306
+Matching Accuracy: 0.011398963730569948
+Recall@1: 0.0093
+Recall@5: 0.0554
+Recall@10: 0.1114
+Recall@20: 0.2104
+Recall@50: 0.3891
+==== Comparing GT: Audio_descriptions/Gemini_audio_visual_descriptions_full.csv with CAP: Audio_descriptions/audio_captions_CLAP.txt with MODEL_TYPE: imagebind ====
+Matched 1930 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.24376376
+Mean similarity: 0.4039888
+Std: 0.120240934
+Min: 0.103512324
+Max: 0.7693299
+Matching Accuracy: 0.010362694300518135
+Recall@1: 0.0104
+Recall@5: 0.0518
+Recall@10: 0.1088
+Recall@20: 0.2010
+Recall@50: 0.3699
+==== Comparing GT: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with CAP: dataset/Datasets-Audio/ESC-50/ESC-50-master/meta/esc50.csv with MODEL_TYPE: imagebind ====
+Matched 2000 files.
+Extracting text features...
+Extracting audio features (batched)...
+Audio-Text similarity mean: 0.20496355
+Mean similarity: 1.0
+Std: 1.67954e-07
+Min: 0.9999996
+Max: 1.0000004
+Matching Accuracy: 0.025
+Recall@1: 0.0250
+Recall@5: 0.1250
+Recall@10: 0.2500
+Recall@20: 0.5000
+Recall@50: 1.0000
